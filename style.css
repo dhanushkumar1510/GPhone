@@ -1,0 +1,240 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+.one {
+    display: inline;
+}
+
+.nav {
+    top: 2px;
+    background-color: white;
+}
+
+nav {
+    display: flex;
+    padding: 39px;
+    margin-left: 80px;
+}
+
+.ul {
+    display: flex;
+}
+
+li {
+    display: inline;
+    margin-left: 36px;
+}
+
+.p1 {
+    display: flex;
+    margin-left: 11%;
+}
+
+.two {
+    display: block;
+    background-color: white;
+}
+
+.h1 {
+    padding: 5%;
+    margin-left: 20px;
+    font-size: 70px;
+}
+
+.two img {
+    display: inline;
+    width: 150px;
+    height: 210px;
+    margin-left: 17%;
+}
+
+.h2 {
+    padding: 5%;
+    margin-left: 20px;
+    font-size: 70px;
+}
+
+.ph {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.ph img {
+    display: flex;
+    background-color: white;
+    margin-left: 26%;
+    border-radius: 15px;
+}
+
+.phh {
+    text-align: center;
+    line-height: 30px;
+}
+
+.four {
+    display: block;
+    font-size: 35px;
+    padding: 5%;
+    margin-left: 50px;
+}
+
+.boxes {
+    display: flex;
+    padding: 20px;
+    margin-left: 50px;
+    width: 800px;
+    justify-content: space-between;
+    gap: 36px;
+}
+
+.card1 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.card2 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.card3 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.card3 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.card4 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.boxes h6 {
+    font-size: 17px;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.boxes h4 {
+    font-size: 22px;
+    padding: 20px;
+}
+
+.boxes button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border-color: blue;
+    background-color: blue;
+    color: white;
+    width: 90px;
+    height: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+.h31 {
+    font-size: 50px;
+    padding: 20px;
+    margin-left: 10%;
+}
+
+.five {
+    display: flex;
+    width: 17cm;
+    margin-left: 8%;
+    margin-top: 10px;
+}
+
+.last {
+    font-size: 20px;
+    display: inline-block;
+    margin-left: 13%;
+
+}
+
+.last h6 {
+    margin-bottom: 11px;
+    font-size: 26px;
+}
+
+.last p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.last2 p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.last3 p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.last2 {
+    margin-left: 30px;
+}
+
+.last3 {
+    margin-left: 40px;
+}
+
+hr {
+    margin-left: 67px;
+    margin-right: 67px;
+}
+
+.six {
+    display: flex;
+}
+
+.six pre {
+    display: flex;
+    margin-top: 22px;
+    font-size: 16px;
+}
+
+.six p {
+    display: block;
+    margin-top: 22px;
+    margin-left: 26px;
+}
+
+.seven {
+    display: flex;
+    padding: 10px;
+}
+
+.seven p {
+    display: flex;
+    margin-top: 16px;
+    margin-left: 68px;
+}
+
+.seven pre {
+    display: flex;
+    margin-left: 40px;
+    margin-top: 18px;
+}
